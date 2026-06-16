@@ -1,0 +1,25 @@
+{
+  "name": "Chiza",
+  "short_name": "Chiza",
+  "description": "A personal emotional growth system — understand, process, and carry your emotions.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5EDD8",
+  "theme_color": "#F5EDD8",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
